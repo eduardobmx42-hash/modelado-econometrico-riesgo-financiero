@@ -1,1 +1,0 @@
-# modelado-econometrico-riesgo-financiero
